@@ -1,6 +1,6 @@
 # Welcome to the mensakas wiki!
 
-# Sprint 1
+# BackLog Sprint 1
 
 ## API:
 - Geolocation mensaka : token mensaka + geoloc + timestamp                              `8h` `Medium`                                                                 
@@ -16,23 +16,23 @@
 - Geolocation mensaka simulator                                                          `8h` `Hard` 
 - Accept order from mensaka with AJAX                                                    `6h` `Hard`
 
-# Sprint 2
+# BackLog Sprint 2
 
 ## API: 
-- Remove message from order 
-- CRUD from order
+- Remove message from order `4h` `Medium`
+- C**RU**D from order `4h` `Medium`
 
 ## ADMIN PANEL:
-- Fix bug redirect from button "Back" in view order
+- Fix bug redirect from button "Back" in view order `2h` `Easy`
 
 ## SIMULATOR
-- Refresh AJAX geolocation position
-- Disconnect geolocation position for inactive riders
-- Show only active rider to set current order
-- Refresh with AJAX the order state view in real time
+- Refresh AJAX geolocation position `2h` `Medium`
+- Disconnect geolocation position for inactive riders  `2h` `Medium`
+- Show only active rider to set current order `1h` `Easy`
+- Refresh with AJAX the order state view in real time `1h` `Easy`
 
 ## OTHER SPECS
-- Clean general code
-- Write the APIs documentation on Wiki
-- Upload to Heroku production
-- Set Database on PostgreSQL
+- Clean general code `4h` `Easy`
+- Write the APIs documentation on Wiki  `5h`   `Easy`
+- Upload to Heroku production `4h` `Medium`
+- Set Database on PostgreSQL `2h` `Medium`
