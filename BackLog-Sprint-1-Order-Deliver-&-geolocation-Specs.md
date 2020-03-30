@@ -1,17 +1,17 @@
 # Welcome to the mensakas wiki!
 
-**# BACKLOG LIVE OPERATOR SPECS**
+# BACKLOG LIVE OPERATOR SPECS
 
-**## API:**
-- geoloc mensaka : token mensaka + geoloc + timestamp                                          `8h` `Medio`                                                                 
-- add message : token (mensaka/admin/business/customer) + id order + msg text                  `8h` `Medio`
+## API:
+- Geolocation mensaka : token mensaka + geoloc + timestamp                              `8h` `Medium`                                                                 
+- Add message on order: token (mensaka/admin/business/customer) + id order + msg text   `8h` `Medium`
 
-**## ADMIN PANEL:**
-- llista mensakas                                                                              `4h` `Facil`
-- visualització geoloc mensaka                                                                 `4h` `Medio`
-- editar order (reassignació mensaka)                                                          `8h` `Dificil` 
-- afegir missatge a order (via API)                                                            `4h` `facil`
+## ADMIN PANEL:
+- Mensakas list from API                                                                 `4h` `Easy`
+- Show Mensaka geolocation                                                               `4h` `Medio`
+- Edit order (reassign mensaka)                                                          `8h` `Hard` 
+- Add new message to order (API)                                                         `4h` `Easy`
 
-**## SIMULADOR:**
-- geoloc mensaka                                                                               `8h` `Dificil` 
-- acceptació order mensaka AJAX                                                                `6h` `Dificil`
+## SIMULATOR:
+- Geolocation mensaka simulator                                                          `8h` `Hard` 
+- Accept order from mensaka with AJAX                                                    `6h` `Hard`
