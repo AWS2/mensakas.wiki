@@ -1,3 +1,5 @@
+# Sprint 2
+
 1. Interficie de gestio de les factures del business.
 2. Interficie de gestio de la comissió del business.
 3. Posta en producció del projecte a Heroku + PostgreSQL.
