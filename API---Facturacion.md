@@ -1,3 +1,11 @@
+- [Facturación](#facturaci-n)
+  * [Rate](#rate)
+    + [OK Example](#ok-example)
+    + [ERROR Example](#error-example)
+  * [Invoice](#invoice)
+    + [OK Example](#ok-example-1)
+    + [ERROR Example](#error-example-1)
+
 # Facturación 
 ## Rate 
 |Endpoint|IN|OUT|
