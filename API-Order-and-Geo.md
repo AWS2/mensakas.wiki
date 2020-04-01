@@ -59,10 +59,10 @@
 |REQUEST|RESPONSE|
 |-------|--------|
 |GET:`/order/4/message` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],message_order: "56 / asd / qweqwe / 234","message":"Orders retrieved successfully."} |
-|PUT:`/order/4/message` | {"success":true,"message":"Updated successfully."} |
+|PUT:`/order/4/message?message='Se retrasa 10 minutos.'` | {"success":true,"message":"Updated successfully."} |
 
 ### ERROR Example Message
 |REQUEST|RESPONSE|
 |-------|--------|
 |GET:`/order/345/message` | {"success":false,"data":"Empty","message":"No data found"} |
-|PUT:`/order/645/message` | {"success":false, "message":"Order not found."} |
+|PUT:`/order/645/message?message=''` | {"success":false, "message":"Message null."} |
