@@ -35,7 +35,7 @@
 |Endpoint|IN|OUT|
 |--------|----------|------------------|
 |GET:`/order` |  | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/> },<br/><br/> **message**: estado de la petición |
-|GET:`/order/{id}` | **id**: Id del order | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/>> },<br/><br/> **message**: estado de la petición |
+|GET:`/order/{id}` | **id**: Id del order | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/> },<br/><br/> **message**: estado de la petición |
 
 ### OK Example Order
 |REQUEST|RESPONSE|
