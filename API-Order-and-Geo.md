@@ -43,14 +43,14 @@
 ### OK Example Order
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"},{"id":5,"order_status_id":5,"payment_id":5,"comanda_id":7,"estimate_time":"08:45:30","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],"message":"Orders retrieved successfully."} |
-|GET:`/order/2` | {"success":true,"data:[{"id":2,"order_status_id":2,"payment_id":2,"comanda_id":3,"estimate_time":"13:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],"message":"Order retrieved successfully."} |
+|GET:`/order` | {"success":true,<br/><br/>"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"},{"id":5,"order_status_id":5,"payment_id":5,"comanda_id":7,"estimate_time":"08:45:30","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],<br/><br/>"message":"Orders retrieved successfully."} |
+|GET:`/order/2` | {"success":true,<br/><br/>"data:[{"id":2,"order_status_id":2,"payment_id":2,"comanda_id":3,"estimate_time":"13:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],<br/><br/>"message":"Order retrieved successfully."} |
 
 ### ERROR Example Order
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order` | {"success":false,"data":"Empty","message":"No data found"} |
-|GET:`/order/1234` | {"success":false,"data":"Empty","message":"Order not found."} |
+|GET:`/order` | {"success":false,<br/><br/>"data":"Empty",<br/><br/>"message":"No data found"} |
+|GET:`/order/1234` | {"success":false,<br/><br/>"data":"Empty",<br/><br/>"message":"Order not found."} |
 
 ## Order Message
 |Endpoint|IN|OUT|
@@ -61,14 +61,14 @@
 ### OK Example Message
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order/4/message` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],message_order: "56 / asd / qweqwe / 234","message":"Orders retrieved successfully."} |
-|PUT:`/order/4/message?message='Se retrasa 10 minutos.'` | {"success":true,"message":"Updated successfully."} |
+|GET:`/order/4/message` | {"success":true,<br/><br/>"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],<br/><br/>message_order: "56 / asd / qweqwe / 234",<br/><br/>"message":"Orders retrieved successfully."} |
+|PUT:`/order/4/message?message='Se retrasa 10 minutos.'` | {"success":true,<br/><br/>"message":"Updated successfully."} |
 
 ### ERROR Example Message
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order/345/message` | {"success":false,"data":"Empty","message":"No data found"} |
-|PUT:`/order/645/message?message=''` | {"success":false, "message":"Message null."} |
+|GET:`/order/345/message` | {"success":false,<br/><br/>"data":"Empty",<br/><br/>"message":"No data found"} |
+|PUT:`/order/645/message?message=''` | {"success":false,<br/><br/>"message":"Message null."} |
 
 ## Order Ticket
 |Endpoint|IN|OUT|
@@ -78,9 +78,9 @@
 ### OK Example Ticket
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order/4/ticket` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],ticket: "{"business": {"name": "restaurante2", "address": "c/123"}, "customer": {"mail": "test@test.com", "address": "C/324"}, "products": [{"product": {"name": "hamburguesa", "price": "10", "extras": [{"product": {"name": "queso", "price": "1"}}, {"product": {"name": "tomate", "price": "1"}}]}}, {"product": {"name": "agua", "price": "1"}}]}","customer_email": "joel.jimenez.lorente@gmail.com","message":"Ticket retrieved successfully."} |
+|GET:`/order/4/ticket` | {"success":true,<br/><br/>"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],<br/><br/>ticket: "{"business": {"name": "restaurante2", "address": "c/123"}, "customer": {"mail": "test@test.com", "address": "C/324"}, "products": [{"product": {"name": "hamburguesa", "price": "10", "extras": [{"product": {"name": "queso", "price": "1"}}, {"product": {"name": "tomate", "price": "1"}}]}}, {"product": {"name": "agua", "price": "1"}}]}",<br/><br/>"customer_email": "example.lorente@gmail.net",<br/><br/>"message":"Ticket retrieved successfully."} |
 
 ### ERROR Example Ticket
 |REQUEST|RESPONSE|
 |-------|--------|
-|GET:`/order/345/ticket` | {"success":false,"data":"Empty","message":"Order not found."} |
+|GET:`/order/345/ticket` | {"success":false,<br/><br/>"data":"Empty",<br/><br/>"message":"Order not found."} |
