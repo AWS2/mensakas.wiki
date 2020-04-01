@@ -19,20 +19,20 @@
 # BackLog Sprint 2
 
 ## API: 
-- Remove message from order `4h` `Medium`
-- C**RU**D from order `4h` `Medium`
+- Remove message from order `4h` `Medium` (Joel)
+- C**RU**D from order `4h` `Medium` (Rafa)
 
 ## ADMIN PANEL:
-- Fix bug redirect from button "Back" in view order `2h` `Easy`
+- Fix bug redirect from button "Back" in view order `2h` `Easy` (Rafa)
 
 ## SIMULATOR
-- Refresh AJAX geolocation position `2h` `Medium`
-- Disconnect geolocation position for inactive riders  `2h` `Medium`
-- Show only active rider to set current order `1h` `Easy`
-- Refresh with AJAX the order state view in real time `1h` `Easy`
+- Refresh AJAX geolocation position `2h` `Medium` (Didac)
+- Disconnect geolocation position for inactive riders  `2h` `Medium` (Didac)
+- Show only active rider to set current order `2h` `Easy` (Joel)
+- Refresh with AJAX the order state view in real time `2h` `Easy` (Joel)
 
 ## OTHER SPECS
-- Clean general code `4h` `Easy`
+- Clean general code `4h` `Easy` (Todos)
 - Write the APIs documentation on Wiki  `5h`   `Easy`
-- Upload to Heroku production `4h` `Medium`
-- Set Database on PostgreSQL `2h` `Medium`
+- Upload to Heroku production `4h` `Medium` (Ferran)
+- Set Database on PostgreSQL `2h` `Medium` (Ferran)
