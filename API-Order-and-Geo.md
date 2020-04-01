@@ -2,7 +2,13 @@
   * [Localización rider](#localización)
     + [OK Example](#ok-example)
     + [ERROR Example](#error-example)
-  
+- [Orders](#orders)
+  * [Order](#order)
+    + [OK Example Order](#ok-example-order)
+    + [ERROR Example Order](#error-example-order)
+  * [Order Message](#order-message)
+    + [OK Example Message](#ok-example-message)
+    + [ERROR Example Message](#error-example-message)
 
 # Geolocalización
 ## Localización
@@ -23,3 +29,40 @@
 |GET:`/geolocation` | {"success":false,"data":"Empty","message":"No data found"} |
 |GET:`/geolocation/1234` | {"success":false,"data":"Empty","message":"The rider has no location"} |
 
+
+# Orders
+## Order
+|Endpoint|IN|OUT|
+|--------|----------|------------------|
+|GET:`/order` |  | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/> },<br/><br/> **message**: estado de la petición |
+|GET:`/order/{id}` | **id**: Id del order | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/>> },<br/><br/> **message**: estado de la petición |
+
+### OK Example Order
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"},{"id":5,"order_status_id":5,"payment_id":5,"comanda_id":7,"estimate_time":"08:45:30","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],"message":"Orders retrieved successfully."} |
+|GET:`/order/2` | {"success":true,"data:[{"id":2,"order_status_id":2,"payment_id":2,"comanda_id":3,"estimate_time":"13:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],"message":"Order retrieved successfully."} |
+
+### ERROR Example Order
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order` | {"success":false,"data":"Empty","message":"No data found"} |
+|GET:`/order/1234` | {"success":false,"data":"Empty","message":"Order not found."} |
+
+## Order Message
+|Endpoint|IN|OUT|
+|--------|----------|------------------|
+|GET:`/order/{id}/message` | **id**: Id del order | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/> },<br/><br/> **message_order**: mensaje de la comanda al que va asociado<br/><br/> **message**: estado de la petición |
+|PUT:`/order/{id}/message` | **id**: Id del order , **message**: mensaje para añadir | **success**: true/false,<br/><br/>**message**: estado de la petición |
+
+### OK Example Message
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order/4/message` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],message_order: "56 / asd / qweqwe / 234","message":"Orders retrieved successfully."} |
+|PUT:`/order/4/message` | {"success":true,"message":"Updated successfully."} |
+
+### ERROR Example Message
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order/345/message` | {"success":false,"data":"Empty","message":"No data found"} |
+|PUT:`/order/645/message` | {"success":false, "message":"Order not found."} |
