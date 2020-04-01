@@ -9,6 +9,9 @@
   * [Order Message](#order-message)
     + [OK Example Message](#ok-example-message)
     + [ERROR Example Message](#error-example-message)
+  * [Order Ticket](#order-ticket)
+    + [OK Example Ticket](#ok-example-ticket)
+    + [ERROR Example Ticket](#error-example-ticket)
 
 # Geolocalización
 ## Localización
@@ -66,3 +69,18 @@
 |-------|--------|
 |GET:`/order/345/message` | {"success":false,"data":"Empty","message":"No data found"} |
 |PUT:`/order/645/message?message=''` | {"success":false, "message":"Message null."} |
+
+## Order Ticket
+|Endpoint|IN|OUT|
+|--------|----------|------------------|
+|GET:`/order/{id}/ticket` | **id**: Id del order | **success**: true/false,<br/><br/>   **data**:{<br/> **id**: id de la order,<br/>  **order_status_id**: id del status al que va asociado,<br/>  **payment_id**: id del payment al que va asociado,<br/>  **comanda_id**: id de la comanda al que va asociado,<br/> **estimate_time**: tiempo estimado para la recogida,<br/>  **created_at**: timestamp hora creación del registro,<br/>  **updated_at**: timestamp ultima modificación<br/> },<br/><br/> **ticket**: json con toda la información de la order (Productos, precio, etc...) <br/><br/> **customer_email**: Email del customer relacionado a la order <br/><br/> **message**: estado de la petición |
+
+### OK Example Ticket
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order/4/ticket` | {"success":true,"data":[{"id":4,"order_status_id":4,"payment_id":4,"comanda_id":6,"estimate_time":"03:58:00","created_at":"2020-03-25 18:38:23","updated_at":"2020-04-01 12:27:07"}],ticket: "{"business": {"name": "restaurante2", "address": "c/123"}, "customer": {"mail": "test@test.com", "address": "C/324"}, "products": [{"product": {"name": "hamburguesa", "price": "10", "extras": [{"product": {"name": "queso", "price": "1"}}, {"product": {"name": "tomate", "price": "1"}}]}}, {"product": {"name": "agua", "price": "1"}}]}","customer_email": "joel.jimenez.lorente@gmail.com","message":"Ticket retrieved successfully."} |
+
+### ERROR Example Ticket
+|REQUEST|RESPONSE|
+|-------|--------|
+|GET:`/order/345/ticket` | {"success":false,"data":"Empty","message":"Order not found."} |
