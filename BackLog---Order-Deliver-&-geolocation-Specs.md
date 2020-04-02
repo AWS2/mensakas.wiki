@@ -33,6 +33,6 @@
 
 ## OTHER SPECS
 - Clean general code `4h` `Easy` (Todos)
-- Write the APIs documentation on Wiki  `5h`   `Easy`
+- Write the APIs documentation on Wiki  `5h`   `Easy` (Ferran)
 - Upload to Heroku production `4h` `Medium` (Ferran)
 - Set Database on PostgreSQL `2h` `Medium` (Ferran)
