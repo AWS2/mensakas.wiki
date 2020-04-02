@@ -3,7 +3,7 @@
 # BackLog Sprint 1
 
 ## API:
-- C**RU**D Business and Products = (API).`4h` `Medium` (Paco and Adrian)
+- **CRUD** Business and Products = (API).`4h` `Medium` (Paco and Adrian)
 
 ## ADMINPANEL:
 - Show all business. `3h` `Medium` (Adrian)
@@ -20,7 +20,7 @@
 
 ## ADMIN PANEL and API:
 
-- C**RU**D Business with AJAX `6h` `Hard` (Adrian and Marc)
+- **CRUD** Business with AJAX `6h` `Hard` (Adrian and Marc)
 - Validate fields before making AJAX calls `6h` `Hard` (Adrian and Marc)
 
 ## SIMULATOR
