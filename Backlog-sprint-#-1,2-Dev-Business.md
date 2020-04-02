@@ -28,4 +28,4 @@
 
 ## OTHER SPECS
 - Document API. `4h` `Medium` (Adrian)
-- Putting into production in heroku `4h` `Medium` (Almudena)
+- Putting into production in heroku `6h` `Medium` (Almudena)
