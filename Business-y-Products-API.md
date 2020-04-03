@@ -2,7 +2,7 @@
   * [Products1](#Products)
     + [OK Example Products](#ok-example-products)
     + [ERROR Example Products](#error-example-products)
-  * [Bussines](#order-message)
+  * [Business](#order-message)
     + [OK Example Bussines](#ok-example-bussines)
     + [ERROR Example Bussines](#error-example-bussines)
 
