@@ -1,8 +1,8 @@
 - [Products](#Products)
-  * [Products](#PRODUCTS)
+  * [Products](#products)
     + [OK Example Products](#ok-example-products)
     + [ERROR Example Products](#error-example-products)
-  * [Business](#BUSINESS)
+  * [Business](#business)
     + [OK Example Bussines](#ok-example-bussines)
     + [ERROR Example Bussines](#error-example-bussines)
 
