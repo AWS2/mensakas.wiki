@@ -1,13 +1,12 @@
 - [Products](#Products)
-  * [Products1](#Products)
+  * [Products](#PRODUCTS)
     + [OK Example Products](#ok-example-products)
     + [ERROR Example Products](#error-example-products)
-  * [Business](#order-message)
+  * [Business](#BUSINESS)
     + [OK Example Bussines](#ok-example-bussines)
     + [ERROR Example Bussines](#error-example-bussines)
 
-
-**BUSINESS**
+#BUSINESS
 | Endpoint | IN | OUT |
 | ------------- | ------------- | ------------- |
 | POST: api/business | Campos para crear nuevo producto | **message**: Confirmación de creación, <br><br> **status**: Código de estado |
@@ -32,7 +31,7 @@
 | GET: api/businesses/zipcode/00000 | {"status":404,"msg":"No businesses found on zipcode 00000"} |
 
 
-**PRODUCTS**
+#PRODUCTS
 | Endpoint | IN | OUT |
 | ------------- | ------------- | ------------- |
 | GET: api/products |  | **status**: 200, <br><br> **msg**: OK, <br><br> **products**: Todos los productos |
