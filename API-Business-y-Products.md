@@ -1,11 +1,11 @@
-- [API Business and Products]
-  * [Business](#busines)
+- [API Business and Products](#api-business-and-products)
+  * [Business](#business)
     + [OK Example Business](#ok-example)
     + [ERROR Example Business](#error-example)
   * [Products](#products)
     + [OK Example Products](#ok-example)
     + [ERROR Example Products](#error-example)
-
+# API Business and Products
 ## Business
 | Endpoint | IN | OUT |
 | ------------- | ------------- | ------------- |
