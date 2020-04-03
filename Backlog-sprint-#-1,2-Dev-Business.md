@@ -27,5 +27,5 @@
 - Command acceptance, collection time and messages.`4h` `Medium` (Marc)
 
 ## OTHER SPECS
-- Document API. `4h` `Medium` (Adrian)
+- Document API. `4h` `Hard` (Paco)
 - Putting into production in heroku `6h` `Medium` (Almudena)
