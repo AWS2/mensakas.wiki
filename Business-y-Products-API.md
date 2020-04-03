@@ -10,7 +10,7 @@
 **BUSINESS**
 | Endpoint | IN | OUT |
 | ------------- | ------------- | ------------- |
-| POST: api/business | Campos para crear nuevo producto | **message**: Confirmacion de creacion, <br><br> **status**: Codigo de estado |
+| POST: api/business | Campos para crear nuevo producto | **message**: Confirmación de creación, <br><br> **status**: Código de estado |
 | GET: api/business |  | **IF NOT OK**: <br> json[<br>**success**: false,<br>**data**: Empty,<br> **message**: Business not found],<br> **status**: 200 <br><br> **IF OK**:<br> json[<br> **success**: true, <br> **data**: Todos los business, <br> **message**: Business retrieved successfully], <br> **status**: 200 |
 | GET: api/businesses/filter/{column}/{value} | **column**: Columna por la que filtrar, <br> **value**: Valor por el que buscar | **IF NOT OK**:<br> Columna no existe -> json[<br> **status**:404, <br> **msg**: La columna buscada no existe],<br> Business no existe ->json[<br> **status**: 404, <br> **msg**: El business no lo ha encontrado <br><br> **IF OK**: <br> json[<br> **status**:200, <br> **msg**: OK, <br> **business**: Información de los businesses] |
 | GET: api/businesses/zipcode/{zipcode} | **zipcode**: Codigo postal | **IF NOT OK**: <br> json[<br> **status**: 404, <br> **msg**: No coincidencias con ese zipcode] <br><br> **IF OK**:<br> json[<br>**status**: 200, <br> **msg**: OK,<br> Información del business]
